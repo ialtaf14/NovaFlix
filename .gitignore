@@ -4,7 +4,7 @@
 .venv
 venv/
 
-# Python Caches
+# Python caches
 __pycache__/
 *.pyc
 
@@ -15,12 +15,19 @@ node_modules/
 dist/
 dist-ssr/
 
-# Data files & databases
+# Runtime data & databases
+users.json
+sessions.json
+chats.db
+activity.json
+notifications.json
 Files/*.pkl
+Files/stories.json
+uploads/*
+!uploads/.gitkeep
 
 # Editor directories
 .vscode/*
 !.vscode/extensions.json
 .idea/
 .DS_Store
-
